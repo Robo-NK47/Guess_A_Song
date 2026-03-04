@@ -1,0 +1,11 @@
+yt-dlp
+lrcup
+demucs
+flet
+flet-web
+pygame
+pydub
+scipy
+torch
+torchaudio
+pyinstaller

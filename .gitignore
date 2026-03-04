@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+env/
+
+# Build outputs
+dist/
+build/
+*.spec.bak
+
+# Runtime / user data (stems are on Google Drive)
+metadata_cache.json
+guessed_songs.json
+downloads/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup folders (off limits)
+*backup*
+
+# Music lists (user-specific)
+Music lists/
