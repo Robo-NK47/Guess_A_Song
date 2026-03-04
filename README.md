@@ -12,11 +12,7 @@
 
 ## Stems Library
 
-Pre-processed stems are available on Google Drive:
-
-**[Download stems (dist folder)](https://drive.google.com/drive/folders/1MBll_O9344ajL45rgItSc_3z6flhyGR2?usp=drive_link)**
-
-Download and extract to your project folder, or point the app's "Play from folder" / "Stems folder" to the extracted location.
+Pre-processed stems are available on Google Drive (contact to get link)
 
 ## Prerequisites
 
